@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leoncitos</title>
+</head>
+<body>
+    <h1>Leoncitosssss</h1>
+    <a href="./perritos.html">Dirigete a Perritossss:D</a>
+    <a href="https://www.tiktok.com/discover/imagen-de-leona-y-leoncito">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbV5t6en7oegJZ3J_XUJ1UxddzjuVp7fP3OnoqL541G9gtc791OMf-uil2Ex_Ujp_yfes&usqp=CAU" alt="Leones">
+    </a>
+    <a href="#leon">Ir a la seccion de adorables</a>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1 id="leon">Leones adorables</h1>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+        axios.get("http://192.168.120.229:5000/") <!--ordena un huevo y le regresa un huevo-->
+        .then((respuesta)=>{
+            console.log(respuesta.message);
+
+
+        })
+
+        
+    </script>
+
+</body>
+</html>

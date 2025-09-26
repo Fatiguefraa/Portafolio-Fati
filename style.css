@@ -1,0 +1,235 @@
+:root {
+    --guindo: #731D2C;
+    --coralito: #BF6979;
+    --malva: #BF8F9C;
+    --patricio: #F2B5A7;
+    --beige: #F2E0D5;
+    --letruskis: #2A290B;
+    --verdecito: #B0BF8F;
+    --presentacion: #555; 
+    --rositabonito: #8b2e57;
+    --c: #cec1a8;
+    --a: #f4e1e0;
+
+    /* Fuentes */
+    --fuente: "Italiana", sans-serif;
+    --fuente2: "Cormorant Garamond", serif;
+    --fuente3: "Noto Serif Display", serif;
+    
+}
+
+
+body {
+    background-color: var(--beige)!important;
+}
+
+nav {
+    background-color: var(--malva)!important;
+    font-family: var(--fuente);
+}
+
+.container-nombres .a-nombre-yo {
+  color: var(--presentacion);
+}
+.container-nombres .a-nombre {
+  color: var(--verdecito);
+}
+.container-nombres {
+  padding: 0;           /* quitar padding grande */
+  margin-left: 2rem;    /* mover a la izquierda */
+  display: flex;
+  align-items: baseline; /* alinear nombres correctamente */
+  gap: 0.5rem;          /* espacio pequeño entre los dos nombres */
+}
+
+.container-nombres .navbar-brand {
+  margin: 0;
+  padding: 0;
+}
+
+.a-nombre-yo {
+  font-size: 2.5rem;
+  font-family: var(--fuente);
+  color: #d63384;
+  text-decoration: none;
+}
+.a-nombre {
+    font-family: var(--fuente2);
+    color: var(--letruskis);
+}
+
+.Im-Container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin-left: 4rem;
+  margin-top: 18rem;
+  margin-bottom: 13rem;
+}
+
+.Im-Container img {
+  width: 250px;      /* ancho del perfil */
+  height: 333px;     /* altura proporcional */
+  object-fit: cover; /* mantiene la proporción y recorta si es necesario */
+  border-radius: 12px; /* opcional, esquinas un poquito redondeadas */
+}
+
+#sobre-mi {
+  background-color: var(--beige);
+}
+
+#sobre-mi h3 {
+  font-family: var(--fuente2);
+  color: var(--presentacion);
+  font: 100;
+}
+
+#sobre-mi h1{
+  font-family: var(--fuente2);
+  color: var(--malva);
+}
+
+#sobre-mi p {
+  font-family: var(--fuente3);
+  color: var(--presentacion);
+}
+
+.hero-box {
+  background: var(--a)!important;
+}
+
+.container-profile {
+  padding: 0 !important; 
+}
+
+/*Mis practicas*/
+#practicas {
+    margin-top: 6rem; /* Ajusta el número para aumentar o disminuir la separación */
+}
+#practicas {
+    padding-top: 6rem; /* Empuja la sección hacia abajo */
+}
+
+/* Cambiar fondo de toda la sección */
+#practicas {
+  background-color: var(--malva)!important; /* un rosita claro */
+  padding: 60px 20px; /* espacio alrededor */
+}
+
+/* Título dentro de Mis Prácticas */
+#practicas h2 {
+  color: var(--beige);
+  font-size: 2.5rem;
+  font-family: var(--fuente2)!important;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Tarjetas de prácticas */
+#practicas .card {
+  background-color: var(--verdecito); /* blanco */
+  border: 2px solid var(); 
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+/* Efecto hover en las tarjetas */
+#practicas .card:hover {
+  transform: scale(1.05);
+  background-color: var(--beige)!important;
+}
+
+#practicas h4{
+  font-family: var(--fuente);
+  color: var(--letruskis);
+}
+
+#practicas p{
+  font-family: var(--fuente3);
+  color: var(--letruskis);
+}
+/* Sección formulario */
+#Formulario {
+  background: var(--beige);   /* fondo claro */
+  padding: 3rem 2rem;
+  border-radius: 15px;
+}
+
+#Formulario h2 {
+  font-family: var(--fuente);
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--letruskis);
+}
+
+#Formulario legend {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #666;
+}
+
+.formulario {
+  font-family: var(--fuente2);
+  max-width: 700px;      /* ancho máximo para que no se estire demasiado */
+  background: var(--malva);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.campo label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+  color: #444;
+}
+
+.input-text {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.input-text:focus {
+  border-color: var(--beige)!important;
+  outline: none;
+  box-shadow: 0 0 5px var(--verdecito);
+}
+
+.boton {
+  background-color: var(--verdecito)!important;
+  color: var(--beige)!important;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton:hover {
+  background-color: var(--verdecito)!important;
+  transform: scale(1.05);
+}
+
+.footer {
+  background-color: var(--presentacion);
+}
+.footer {
+  margin-top: 5rem;       /* separación con lo demás */
+  font-size: 14px;
+}
+
+.footer-redes a {
+  color: var(--malva);
+  font-family: var(--fuente3)!important;
+  font-size: 28px;        /* tamaño de los íconos */
+  margin: 0 12px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer-redes a:hover {
+  color: #ffffff;         /* se pone blanco al pasar el mouse */
+  transform: scale(1.2);  /* efecto de zoom */
+}
+
+
